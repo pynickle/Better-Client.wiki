@@ -1,6 +1,6 @@
-Welcome to the Better-Client wiki!
+![title.png](https://github.com/pynickle/Better-Client/blob/master/title.png?raw=true)
 
-![title.png](title.png)
+### Welcome to the Better-Client wiki!
 
 ## Description
 
