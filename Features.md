@@ -25,3 +25,6 @@
 
 ### **8.** *Axolotl Bucket Fix*
 * Now buckets containing different variants of axolotl display different textures.
+
+### **9.** *Chat History Retention*
+* Now, quitting the world and server will not clear the chat history.
