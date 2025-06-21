@@ -22,7 +22,8 @@ This mod is actively being updated and more features will be added in the future
 
 ## Version Support
 
-* **1.21.1 Neoforge/Fabric: Synced With 1.21.5**
-* **1.21.5 Neoforge/Fabric: Active Update**
+* **1.21.1 Neoforge/Fabric: Stop Updating**
+* **1.21.5 Neoforge/Fabric: Stop Updating**
+* **1.21.6 Neoforge/Fabric: Active Updating**
 
 ### **Separated from mod [Enchanting Vanilla](https://www.curseforge.com/minecraft/mc-mods/enchanting-vanilla)**
